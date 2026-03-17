@@ -22,6 +22,7 @@ function App() {
       <ProfileCard name="Sumit" role="Web Developer" location="Bangalore" />
       <ProfileCard name="Priya" role="Designer" location="Mumbai" />
       <ProfileCard name="Rahul" role="Backend Engineer" location="Delhi" />
+      <ProfileCard name="Amrita" role="Product Manager" location="Pune" />
     </div>
   )
 }
